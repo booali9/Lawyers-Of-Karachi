@@ -39,7 +39,7 @@ export const founder = {
   role: "Founder",
   court: "Advocate, Supreme Court of Pakistan",
   credentials: "M.Com  ·  LL.B",
-  photo: null,
+  photo: "/images/team/shamsuddin-rajper.jpg",
   office: "Sukkur & Hyderabad",
   practice: ["Constitutional Law", "Criminal Prosecution", "Administrative Law"],
   bio: "Mr. Shamsuddin Rajper founded Shams Law Chamber in Khairpur Mirs in 2002 and has led its growth into a full-service practice spanning Sindh. His distinguished public-service career shapes the Chamber's culture of integrity and rigour.",

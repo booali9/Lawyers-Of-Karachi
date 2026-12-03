@@ -118,6 +118,8 @@
 
 /* ─── FOUNDER ─── */
 .founderSection { background: #0a0a0a; padding: 6rem 0 7rem; }
+.founderPhotoWrap { position: relative; width: 240px; height: 300px; border-radius: 8px; overflow: hidden; margin-bottom: 2rem; border: 1px solid rgba(255,255,255,0.16); background: #1a1a1a; }
+.founderPhoto { object-fit: cover; object-position: top center; }
 .founderGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
 .founderName { font-family: var(--font-playfair), serif; font-size: clamp(1.8rem, 3vw, 2.6rem); color: #fff; margin: 0 0 0.6rem; }
 .founderMeta { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 2px; color: rgba(255,255,255,0.45); margin: 0 0 1.5rem; }

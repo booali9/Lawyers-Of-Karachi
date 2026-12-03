@@ -126,6 +126,9 @@ export default function LawyersPage() {
           <div className="container">
             <div className={styles.founderGrid}>
               <div>
+                <div className={styles.founderPhotoWrap}>
+                  <Portrait name={founder.name} photo={founder.photo} className={styles.founderPhoto} />
+                </div>
                 <p className={`${styles.eyebrow} ${styles.eyebrowInverse}`}><span className={styles.eyebrowLine} />Founder</p>
                 <h2 className={styles.founderName}>{founder.name}</h2>
                 <p className={styles.founderMeta}>{founder.credentials} &nbsp;·&nbsp; {founder.office}</p>

@@ -6,7 +6,7 @@ import { Scale, Landmark, ShieldCheck, Users, Globe, HeartHandshake, BadgeCheck,
 import LogoMarquee from "@/components/LogoMarquee";
 import PracticeVisual from "@/components/PracticeVisual";
 import { firm, contact, offices, firmStats, practiceAreas, clientGroups, clientLogos, mediaLogos, whyUs } from "@/data/firm";
-import { partners } from "@/data/team";
+import { partners, founder } from "@/data/team";
 import styles from "./page.module.css";
 
 const whyIcons = [
@@ -155,6 +155,17 @@ export default function Home() {
             </div>
 
             <div className={styles.partnersList}>
+              <div className={styles.partnerRow}>
+                <div className={styles.partnerProfile}>
+                  <img src={founder.photo} alt={founder.name} className={styles.partnerImage} />
+                  <h3 className={styles.partnerName}>{founder.name}</h3>
+                  <div className={styles.partnerTitle}>{founder.role}, {founder.court}</div>
+                  <div className={styles.partnerCreds}>{founder.credentials}</div>
+                </div>
+                <p className={styles.partnerBio}>
+                  {founder.bio}
+                </p>
+              </div>
               {partners.map((partner) => (
                 <div key={partner.slug} className={styles.partnerRow}>
                   <div className={styles.partnerProfile}>
