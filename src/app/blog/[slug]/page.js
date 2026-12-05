@@ -57,6 +57,23 @@ export default async function BlogPostPage({ params }) {
             <div className={styles.articleContent}>
               {isNccia ? (
                 <>
+                  <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{
+                      __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "Article",
+                        headline: NCCIA_TITLE,
+                        description:
+                          "What an NCCIA notice means under PECA, what you should never do, your rights during an inquiry, and the steps that protect you.",
+                        datePublished: "2026-12-05",
+                        author: { "@type": "Organization", name: "Shams Law Chamber" },
+                        publisher: { "@type": "Organization", name: "Shams Law Chamber" },
+                        mainEntityOfPage:
+                          "https://shamslawchamber.com/blog/received-an-nccia-notice-what-it-means-and-what-to-do-next",
+                      }),
+                    }}
+                  />
                   <p className={styles.leadPara}>
                     A notice from the National Cyber Crime Investigation Agency (NCCIA) is usually the first
                     sign that a complaint has been filed against you under the Prevention of Electronic Crimes

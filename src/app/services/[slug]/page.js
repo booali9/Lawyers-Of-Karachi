@@ -29,6 +29,22 @@ export default async function ServicePage({ params }) {
     <>
       <Navbar />
       <main className={styles.serviceMain}>
+        {service.faqs && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: service.faqs.map((faq) => ({
+                  "@type": "Question",
+                  name: faq.q,
+                  acceptedAnswer: { "@type": "Answer", text: faq.a },
+                })),
+              }),
+            }}
+          />
+        )}
         {/* ─── HERO ─── */}
         <section className={styles.serviceHero}>
           <Image
@@ -62,6 +78,11 @@ export default async function ServicePage({ params }) {
                 <p className={styles.eyebrowDark}><span className={styles.eyebrowLineDark} />Overview</p>
                 <h2>Expert Representation in {service.shortTitle}</h2>
                 <p className={styles.overviewText}>{service.overview}</p>
+                {service.guide && (
+                  <Link href={service.guide.href} className={styles.sidebarCta}>
+                    {service.guide.label} <ArrowRight size={14} />
+                  </Link>
+                )}
               </div>
               <div className={styles.overviewSidebar}>
                 <div className={styles.sidebarCard}>
