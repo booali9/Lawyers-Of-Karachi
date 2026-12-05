@@ -3,6 +3,7 @@ export default function robots() {
     rules: {
       userAgent: "*",
       allow: "/",
+      disallow: "/private-jets",
     },
     sitemap: "https://shamslawchamber.com/sitemap.xml",
   };
