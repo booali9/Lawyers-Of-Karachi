@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Scale, Landmark, ShieldCheck, Users, Globe, HeartHandshake, BadgeCheck, Phone, ArrowRight, MapPin } from "lucide-react";
 import LogoMarquee from "@/components/LogoMarquee";
+import NcciaHighlight from "@/components/NcciaHighlight";
 import PracticeVisual from "@/components/PracticeVisual";
 import { firm, contact, offices, firmStats, practiceAreas, clientGroups, clientLogos, mediaLogos, whyUs } from "@/data/firm";
 import { partners, founder } from "@/data/team";
@@ -83,31 +84,7 @@ export default function Home() {
         </section>
 
         {/* ─── NCCIA HIGHLIGHT ─── */}
-        <section className={styles.ncciaSection} aria-label="Cyber Crime and NCCIA Matters">
-          <div className="container">
-            <div className={styles.ncciaInner}>
-              <p className={styles.ncciaEyebrow}>
-                <span className={styles.eyebrowLine} />
-                Cyber Crime &amp; NCCIA Matters
-                <span className={styles.eyebrowLine} />
-              </p>
-              <h2 className={styles.ncciaTitle}>Received an NCCIA Notice?</h2>
-              <p className={styles.ncciaBody}>
-                Shams Law Chamber regularly represents clients in cases investigated by the National Cyber
-                Crime Investigation Agency (NCCIA) under the Prevention of Electronic Crimes Act (PECA),
-                from inquiry and bail to trial.
-              </p>
-              <div className={styles.ncciaActions}>
-                <Link href="/blog/received-an-nccia-notice-what-it-means-and-what-to-do-next" className={styles.ncciaPrimary}>
-                  Read the NCCIA Guide <ArrowRight size={16} />
-                </Link>
-                <Link href="/services/cyber-crime" className={styles.ncciaGhost}>
-                  Cyber Crime &amp; NCCIA Practice
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
+        <NcciaHighlight />
 
         {/* ─── THE CHAMBER ─── */}
         <section className={`${styles.introSection} cut-top-reverse`}>
