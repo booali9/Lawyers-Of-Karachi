@@ -7,7 +7,7 @@ import { firm, contact, offices } from "@/data/firm";
 import styles from "./contact.module.css";
 
 export const metadata = {
-  title: "Contact Us",
+  title: "Contact Shams Law Chamber | Karachi Lawyers, Call or WhatsApp",
   description:
     "Contact Shams Law Chamber — Karachi head office at Old Sunset Boulevard, DHA Phase II, with regional offices in Hyderabad and Sukkur. Call or WhatsApp +92 310 3381280.",
 };

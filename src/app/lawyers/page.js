@@ -8,7 +8,7 @@ import { firm, firmStats } from "@/data/firm";
 import styles from "./lawyers.module.css";
 
 export const metadata = {
-  title: "Our Team",
+  title: "Our Lawyers in Karachi | Shams Law Chamber",
   description:
     "Meet the advocates of Shams Law Chamber — managing partners, senior associates and associates practising before the District Courts, the Sindh High Court and the Superior Courts of Pakistan from Karachi, Hyderabad and Sukkur.",
 };

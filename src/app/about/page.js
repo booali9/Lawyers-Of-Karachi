@@ -8,7 +8,7 @@ import { firm, practiceAreas } from "@/data/firm";
 import styles from "./about.module.css";
 
 export const metadata = {
-  title: "About Us",
+  title: "About Shams Law Chamber | Karachi Law Firm Since 2002",
   description:
     "Shams Law Chamber was founded in 2002 by Mr. Shamsuddin Rajper in Khairpur Mirs and has grown into one of Sindh's most established full-service law firms, registered with the Sindh Bar Council (No. 663/BC) with offices in Karachi, Hyderabad and Sukkur.",
 };
