@@ -13,6 +13,15 @@ export const metadata = {
 export default function BlogPage() {
   const blogPosts = [
     {
+      category: "Cyber Crime",
+      title: "Received an NCCIA Notice? What It Means and What to Do Next",
+      excerpt: "An NCCIA notice is the first stage of a PECA inquiry, not a conviction. What the notice means, what you should never do, your rights, and the steps that protect you, explained by our cyber crime team.",
+      date: "December 5, 2026",
+      author: "Shams Law Chamber",
+      readTime: "9 min read",
+      image: "/images/hero_banner.png"
+    },
+    {
       category: "Criminal Law",
       title: "Understanding Bail Laws in Pakistan: Your Complete Guide",
       excerpt: "Learn about bail procedures, types of bail, and your rights under Pakistani criminal law. Essential information for anyone facing criminal charges.",
@@ -60,7 +69,7 @@ export default function BlogPage() {
     {
       category: "Cyber Crime",
       title: "PECA 2016: Your Rights and Cyber Defamation in Pakistan",
-      excerpt: "How to report cyber harassment, digital fraud, and online defamation to the FIA under the Prevention of Electronic Crimes Act.",
+      excerpt: "How to report cyber harassment, digital fraud, and online defamation to the NCCIA under the Prevention of Electronic Crimes Act.",
       date: "May 15, 2026",
       author: "Shams Law Chamber",
       readTime: "7 min read",

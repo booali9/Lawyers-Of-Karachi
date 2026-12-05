@@ -15,6 +15,7 @@ const routes = [
   "/services/cyber-crime",
   "/services/banking-finance",
   "/blog",
+  "/blog/received-an-nccia-notice-what-it-means-and-what-to-do-next",
   "/faq",
   "/success-stories",
   "/book-consultation",
