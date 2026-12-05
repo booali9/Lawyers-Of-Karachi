@@ -242,7 +242,7 @@ export const servicesData = {
   "cyber-crime": {
     title: "Cyber Crime Defense",
     shortTitle: "Cyber Crime",
-    desc: "Specialized legal services for cyber crime and digital law matters",
+    desc: "NCCIA cyber crime lawyers in Karachi. Defence in NCCIA investigations and PECA cases, from inquiry and bail to trial.",
     icon: "💻",
     overview: "In the digital age, cyber crimes have become increasingly prevalent. Shams Law Chamber provides specialized representation in NCCIA cyber crime cases, online fraud, digital harassment, and data protection matters. Our team understands both the legal and technical aspects of cyber law, providing effective defense against cyber crime allegations. Shams Law Chamber regularly represents clients in cases investigated by the National Cyber Crime Investigation Agency (NCCIA) under the Prevention of Electronic Crimes Act (PECA), from inquiry and bail to trial.",
     services: [

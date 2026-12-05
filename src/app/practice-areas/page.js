@@ -10,7 +10,7 @@ import { servicesData } from "../services/[slug]/servicesData";
 
 export const metadata = {
   title: "Practice Areas | Shams Law Chamber - Comprehensive Legal Services",
-  description: "Expert legal services across Criminal Law, Civil Law, Family Law, Corporate Law, Property Law, and Cyber Crime in Pakistan.",
+  description: "Expert legal services across Criminal Law, Civil Law, Family Law, Corporate Law, Property Law, Cyber Crime and NCCIA matters in Pakistan.",
 };
 
 export default function PracticeAreasPage() {
