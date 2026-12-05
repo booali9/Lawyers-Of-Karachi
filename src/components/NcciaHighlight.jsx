@@ -76,7 +76,7 @@ export default function NcciaHighlight() {
             <div className={styles.frame} aria-hidden="true" />
             <div className={styles.imgWrap}>
               <Image
-                src="/images/nccia-cyber.jpg"
+                src="/images/nccia-investigation.jpg"
                 alt="Cyber crime and NCCIA legal defence"
                 fill
                 sizes="(max-width: 900px) 100vw, 540px"
