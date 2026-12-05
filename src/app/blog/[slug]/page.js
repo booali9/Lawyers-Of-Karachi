@@ -14,6 +14,26 @@ export function generateMetadata({ params }) {
       title: `${NCCIA_TITLE} | Shams Law Chamber`,
       description:
         "Received a notice from the National Cyber Crime Investigation Agency (NCCIA)? What a PECA inquiry notice means, what you should never do, your rights, and the steps that protect you. Guidance from the NCCIA lawyers at Shams Law Chamber, Karachi.",
+      openGraph: {
+        type: "article",
+        title: NCCIA_TITLE,
+        description:
+          "What an NCCIA notice means, what you should never do, your rights during a PECA inquiry, and the steps that protect you. Guidance from the NCCIA lawyers at Shams Law Chamber, Karachi.",
+        url: "https://shamslawchamber.com/blog/received-an-nccia-notice-what-it-means-and-what-to-do-next",
+        images: [
+          {
+            url: "https://shamslawchamber.com/images/nccia-investigation.jpg",
+            width: 1125,
+            height: 750,
+            alt: "Cyber crime and NCCIA case investigation, Shams Law Chamber Karachi",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: NCCIA_TITLE,
+        images: ["https://shamslawchamber.com/images/nccia-investigation.jpg"],
+      },
     };
   }
   return { title: "Legal Article | Shams Law Chamber" };

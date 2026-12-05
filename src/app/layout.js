@@ -62,24 +62,93 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_PK",
+    url: "https://shamslawchamber.com",
     siteName: "Shams Law Chamber",
     title: "Shams Law Chamber | Barristers & Advocates",
     description:
       "A full-service law firm established in 2002 and registered with the Sindh Bar Council (No. 663/BC), with offices in Karachi, Hyderabad and Sukkur.",
+    images: [
+      {
+        url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg",
+        width: 1696,
+        height: 1472,
+        alt: "Shamsuddin Rajper, Founder of Shams Law Chamber",
+      },
+      {
+        url: "https://shamslawchamber.com/images/nccia-investigation.jpg",
+        width: 1125,
+        height: 750,
+        alt: "Cyber crime and NCCIA case investigation, Shams Law Chamber Karachi",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Shams Law Chamber | Barristers & Advocates",
     description:
       "Litigation, corporate advisory, dispute resolution and regulatory compliance across Sindh since 2002.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
   },
   robots: { index: true, follow: true },
+};
+
+const firmSchema = {
+  "@context": "https://schema.org",
+  "@type": "Attorney",
+  "@id": "https://shamslawchamber.com/#firm",
+  name: "Shams Law Chamber",
+  url: "https://shamslawchamber.com",
+  logo: "https://shamslawchamber.com/icon.png",
+  image: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg",
+  description:
+    "Full-service law firm in Karachi established in 2002, registered with the Sindh Bar Council (No. 663/BC). Litigation, corporate advisory and NCCIA cyber crime matters across Sindh.",
+  foundingDate: "2002",
+  telephone: "+92 310 3381280",
+  email: "AdvJahangirshams@gmail.com",
+  priceRange: "$$",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Mezzanine Floor, Building No. 28-C, Old Sunset Boulevard, DHA Phase II",
+    addressLocality: "Karachi",
+    addressRegion: "Sindh",
+    addressCountry: "PK",
+  },
+  founder: {
+    "@type": "Person",
+    name: "Shamsuddin Rajper",
+    jobTitle: "Founder",
+    image: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg",
+  },
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+92 310 3381280",
+    contactType: "customer service",
+    areaServed: "PK",
+    availableLanguage: ["en", "ur"],
+    url: "https://wa.me/923103381280",
+  },
+  areaServed: ["Karachi", "Hyderabad", "Sukkur", "Sindh", "Pakistan"],
+  knowsAbout: [
+    "NCCIA Cases",
+    "Cyber Crime Law",
+    "PECA",
+    "Criminal Law",
+    "Corporate Law",
+    "Family Law",
+    "Property Law",
+    "Constitutional Law",
+    "Banking and Finance Law",
+  ],
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(firmSchema) }}
+        />
         {children}
         <WhatsAppFloat />
       </body>

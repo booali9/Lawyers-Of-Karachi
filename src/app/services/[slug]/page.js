@@ -11,9 +11,36 @@ export function generateMetadata({ params }) {
   const service = servicesData[params.slug];
   if (!service) return { title: "Service Not Found" };
 
+  const ogImage =
+    params.slug === "cyber-crime"
+      ? {
+          url: "https://shamslawchamber.com/images/nccia-investigation.jpg",
+          width: 1125,
+          height: 750,
+          alt: "Cyber crime and NCCIA case investigation, Shams Law Chamber Karachi",
+        }
+      : {
+          url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg",
+          width: 1696,
+          height: 1472,
+          alt: "Shamsuddin Rajper, Founder of Shams Law Chamber",
+        };
+
   return {
     title: `${service.title} | Shams Law Chamber`,
     description: service.desc,
+    openGraph: {
+      type: "website",
+      title: `${service.title} | Shams Law Chamber`,
+      description: service.desc,
+      images: [ogImage],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${service.title} | Shams Law Chamber`,
+      description: service.desc,
+      images: [ogImage.url],
+    },
   };
 }
 

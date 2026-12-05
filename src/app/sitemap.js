@@ -25,12 +25,33 @@ const routes = [
   "/terms-conditions",
 ];
 
+const routeImages = {
+  "": [
+    `${siteUrl}/images/team/shamsuddin-rajper.jpg`,
+    `${siteUrl}/images/nccia-investigation.jpg`,
+  ],
+  "/lawyers": [`${siteUrl}/images/team/shamsuddin-rajper.jpg`],
+  "/services/cyber-crime": [`${siteUrl}/images/nccia-investigation.jpg`],
+  "/blog/received-an-nccia-notice-what-it-means-and-what-to-do-next": [
+    `${siteUrl}/images/nccia-investigation.jpg`,
+  ],
+};
+
 export default function sitemap() {
   const now = new Date();
   return routes.map((route) => ({
     url: `${siteUrl}${route}`,
     lastModified: now,
     changeFrequency: route === "" ? "weekly" : "monthly",
-    priority: route === "" ? 1 : route.startsWith("/services") ? 0.8 : 0.6,
+    priority:
+      route === ""
+        ? 1
+        : route === "/services/cyber-crime" ||
+            route.startsWith("/blog/received-an-nccia")
+          ? 0.9
+          : route.startsWith("/services")
+            ? 0.8
+            : 0.6,
+    ...(routeImages[route] ? { images: routeImages[route] } : {}),
   }));
 }
