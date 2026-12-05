@@ -104,9 +104,9 @@ export default function ServicesPage() {
       title: "Cyber Crime",
       icon: "💻",
       shortDesc: "Specialized cyber crime defense and digital law expertise",
-      fullDesc: "With the rise of digital crimes, we provide specialized representation in FIA cyber crime cases, online fraud, digital harassment, and data protection matters. Our team stays updated on evolving cyber laws and regulations.",
+      fullDesc: "With the rise of digital crimes, we provide specialized representation in NCCIA cyber crime cases, online fraud, digital harassment, and data protection matters. Our team stays updated on evolving cyber laws and regulations.",
       list: [
-        "FIA Cyber Crime Cases",
+        "NCCIA Cyber Crime Cases",
         "Online Fraud & Scams",
         "Digital Harassment & Defamation",
         "Data Protection & Privacy",

@@ -79,9 +79,9 @@ const practiceAreas = [
     ),
   },
   {
-    title: "Cyber Crime",
-    desc: "Specialized representation in FIA cyber crime cases and digital fraud matters.",
-    items: ["FIA Cases", "Online Harassment", "Digital Fraud", "Data Protection"],
+    title: "Cyber Crime & NCCIA",
+    desc: "Specialized representation in NCCIA cyber crime cases and digital fraud matters.",
+    items: ["NCCIA Cases", "Online Harassment", "Digital Fraud", "Data Protection"],
     href: "/services/cyber-crime",
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">

@@ -244,9 +244,9 @@ export const servicesData = {
     shortTitle: "Cyber Crime",
     desc: "Specialized legal services for cyber crime and digital law matters",
     icon: "💻",
-    overview: "In the digital age, cyber crimes have become increasingly prevalent. Shams Law Chamber provides specialized representation in FIA cyber crime cases, online fraud, digital harassment, and data protection matters. Our team understands both the legal and technical aspects of cyber law, providing effective defense against cyber crime allegations.",
+    overview: "In the digital age, cyber crimes have become increasingly prevalent. Shams Law Chamber provides specialized representation in NCCIA cyber crime cases, online fraud, digital harassment, and data protection matters. Our team understands both the legal and technical aspects of cyber law, providing effective defense against cyber crime allegations. Shams Law Chamber regularly represents clients in cases investigated by the National Cyber Crime Investigation Agency (NCCIA) under the Prevention of Electronic Crimes Act (PECA), from inquiry and bail to trial.",
     services: [
-      { title: "FIA Cyber Cases", desc: "Defense in FIA cybercrime wing investigations and prosecutions under PECA." },
+      { title: "NCCIA Cyber Cases", desc: "Defense in NCCIA investigations and prosecutions under PECA." },
       { title: "Online Fraud", desc: "Cases involving online scams, digital fraud, and internet-based financial crimes." },
       { title: "Digital Harassment", desc: "Legal action against cyberbullying, online harassment, and digital stalking." },
       { title: "Defamation Online", desc: "Cases of online defamation, character assassination, and reputation damage." },
@@ -255,7 +255,7 @@ export const servicesData = {
     ],
     whyChoose: [
       "Specialized cyber law expertise",
-      "Understanding of FIA procedures",
+      "Understanding of NCCIA procedures",
       "Technical and legal knowledge",
       "Quick response to cyber emergencies",
       "Experience with PECA cases",
@@ -265,13 +265,13 @@ export const servicesData = {
       { step: "Incident Assessment", desc: "Understanding the cyber crime allegation or digital issue" },
       { step: "Evidence Analysis", desc: "Review of digital evidence, IP logs, and electronic records" },
       { step: "Defense Strategy", desc: "Development of legal and technical defense approach" },
-      { step: "FIA Representation", desc: "Representation during FIA investigation and proceedings" },
+      { step: "NCCIA Representation", desc: "Representation during NCCIA investigation and proceedings" },
       { step: "Court Defense", desc: "Trial defense in cyber crime cases with technical expertise" }
     ],
     faqs: [
       { q: "What is PECA?", a: "Prevention of Electronic Crimes Act (PECA) 2016 is Pakistan's main cyber crime law covering offenses like hacking, identity theft, online harassment, and cyber terrorism." },
       { q: "Can I be arrested for social media posts?", a: "Yes, under PECA if posts contain illegal content, defamation, or incite violence. We provide immediate legal assistance if you face such allegations." },
-      { q: "How to report cyber crime?", a: "Report to FIA Cyber Crime Wing or through their online portal. We can assist you in proper reporting and legal follow-up." }
+      { q: "How to report cyber crime?", a: "Report to the National Cyber Crime Investigation Agency (NCCIA). We can assist you in proper reporting and legal follow-up." }
     ]
   },
 
