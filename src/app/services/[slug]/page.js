@@ -7,12 +7,13 @@ import { Phone, Mail, MessageCircle, ArrowRight, CheckCircle2, ChevronRight } fr
 import styles from "./service.module.css";
 import { servicesData } from "./servicesData";
 
-export function generateMetadata({ params }) {
-  const service = servicesData[params.slug];
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  const service = servicesData[slug];
   if (!service) return { title: "Service Not Found" };
 
   const ogImage =
-    params.slug === "cyber-crime"
+    slug === "cyber-crime"
       ? {
           url: "https://shamslawchamber.com/images/nccia-investigation.jpg",
           width: 1125,
