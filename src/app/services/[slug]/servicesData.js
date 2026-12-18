@@ -240,9 +240,9 @@ export const servicesData = {
   },
 
   "cyber-crime": {
-    title: "Cyber Crime Defense",
-    shortTitle: "Cyber Crime",
-    desc: "NCCIA cyber crime lawyers in Karachi. Defence in NCCIA investigations and PECA cases, from inquiry and bail to trial.",
+    title: "NCCIA Cyber Crime Lawyers in Karachi",
+    shortTitle: "NCCIA Cyber Crime",
+    desc: "NCCIA case lawyers in Karachi: defence in NCCIA inquiry, FIR, bail and PECA trial. Shams Law Chamber represents clients in National Cyber Crime Investigation Agency cases across Sindh.",
     icon: "💻",
     overview: "In the digital age, cyber crimes have become increasingly prevalent. Shams Law Chamber provides specialized representation in NCCIA cyber crime cases, online fraud, digital harassment, and data protection matters. Our team understands both the legal and technical aspects of cyber law, providing effective defense against cyber crime allegations. Shams Law Chamber regularly represents clients in cases investigated by the National Cyber Crime Investigation Agency (NCCIA) under the Prevention of Electronic Crimes Act (PECA), from inquiry and bail to trial.",
     guide: { href: "/blog/received-an-nccia-notice-what-it-means-and-what-to-do-next", label: "Received an NCCIA Notice? Read Our Step-by-Step Guide" },
@@ -270,9 +270,12 @@ export const servicesData = {
       { step: "Court Defense", desc: "Trial defense in cyber crime cases with technical expertise" }
     ],
     faqs: [
+      { q: "What should I do if I receive an NCCIA notice or call for inquiry?", a: "Do not ignore it and do not give a statement without legal advice. Note the inquiry number and the officer's name, preserve your devices and records, and contact an NCCIA lawyer before appearing. Shams Law Chamber prepares clients for NCCIA inquiries and represents them at every stage." },
+      { q: "Can I get bail in an NCCIA or PECA case?", a: "Yes. Bail depends on the sections invoked and the stage of the case. We file pre-arrest and post-arrest bail in NCCIA and PECA matters and argue for protection from arrest where the law allows." },
       { q: "What is PECA?", a: "Prevention of Electronic Crimes Act (PECA) 2016 is Pakistan's main cyber crime law covering offenses like hacking, identity theft, online harassment, and cyber terrorism." },
       { q: "Can I be arrested for social media posts?", a: "Yes, under PECA if posts contain illegal content, defamation, or incite violence. We provide immediate legal assistance if you face such allegations." },
-      { q: "How to report cyber crime?", a: "Report to the National Cyber Crime Investigation Agency (NCCIA). We can assist you in proper reporting and legal follow-up." }
+      { q: "How do I report a cyber crime to NCCIA?", a: "A complaint can be filed with the National Cyber Crime Investigation Agency (NCCIA) online or at an NCCIA office. We assist complainants in drafting the complaint, preserving digital evidence and following up the inquiry." },
+      { q: "Which lawyer handles NCCIA cases at Shams Law Chamber?", a: "NCCIA and PECA matters at Shams Law Chamber are handled under Advocate Jahangir Shams. Call or WhatsApp 0310 3381280 for a consultation." }
     ]
   },
 
