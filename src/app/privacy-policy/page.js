@@ -3,8 +3,24 @@ import Footer from "@/components/Footer";
 import styles from "./legal.module.css";
 
 export const metadata = {
-  title: "Privacy Policy | Shams Law Chamber - Data Protection & Privacy",
-  description: "Learn how Shams Law Chamber protects your personal information and maintains client confidentiality in accordance with Pakistani law and attorney-client privilege."
+  title: "Privacy Policy",
+  description: "How Shams Law Chamber protects personal information and client confidentiality under Pakistani law and attorney client privilege.",
+  alternates: { canonical: "/privacy-policy" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/privacy-policy",
+    siteName: "Shams Law Chamber",
+    title: "Privacy Policy | Shams Law Chamber",
+    description: "How Shams Law Chamber protects personal information and client confidentiality under Pakistani law and attorney client privilege.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Policy | Shams Law Chamber",
+    description: "How Shams Law Chamber protects personal information and client confidentiality under Pakistani law and attorney client privilege.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 export default function PrivacyPolicyPage() {
