@@ -4,8 +4,24 @@ import Link from "next/link";
 import styles from "./success.module.css";
 
 export const metadata = {
-  title: "Success Stories | Shams Law Chamber - Case Results & Client Testimonials",
-  description: "Read about our successful cases and satisfied clients. Shams Law Chamber has achieved favorable outcomes in thousands of cases across Criminal, Family, Corporate, and Property Law.",
+  title: "Success Stories and Case Results",
+  description: "Case results and client work of Shams Law Chamber across criminal, family, corporate, banking and property matters in Sindh.",
+  alternates: { canonical: "/success-stories" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/success-stories",
+    siteName: "Shams Law Chamber",
+    title: "Success Stories and Case Results | Shams Law Chamber",
+    description: "Case results and client work of Shams Law Chamber across criminal, family, corporate, banking and property matters in Sindh.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Success Stories and Case Results | Shams Law Chamber",
+    description: "Case results and client work of Shams Law Chamber across criminal, family, corporate, banking and property matters in Sindh.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 export default function SuccessStoriesPage() {
