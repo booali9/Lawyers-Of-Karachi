@@ -28,8 +28,8 @@ export async function generateMetadata({ params }) {
         };
 
   return {
-    title: `${service.title} Lawyers in Karachi`,
-    description: service.desc,
+    title: slug === "cyber-crime" ? service.title : `${service.title} Lawyers in Karachi`,
+    description: `${service.desc} Shams Law Chamber advocates in Karachi, Hyderabad and Sukkur. Call or WhatsApp +92 310 3381280.`,
     alternates: { canonical: `/services/${slug}` },
     openGraph: {
       type: "website",
