@@ -142,7 +142,13 @@ export const teamByOffice = [
         rank: "Senior Associates",
         members: [
           { name: "Mr. Syed Sikandar Ali Shah", court: "Advocate, High Court", photo: null, practice: ["Civil Law", "Criminal Law"] },
-          { name: "Mr. Abdul Salam Sheikh", court: "Advocate, High Court", photo: null, practice: ["Civil Law", "Service Matters"] },
+          {
+            name: "Mr. Abdul Salam Sheikh",
+            court: "Advocate, High Court",
+            photo: "/images/team/abdul-salam-sheikh.jpg",
+            practice: ["Civil Law", "Service Matters"],
+            bio: "With Shams Law Chamber since 19 June 2013, practising civil law and service matters from the Sukkur office.",
+          },
           { name: "Mr. Abdul Raheem Mahar", court: "Advocate, High Court", photo: null, practice: ["Criminal Law", "Constitutional Law"] },
         ],
       },
