@@ -6,8 +6,24 @@ import { ArrowRight, Calendar, User } from "lucide-react";
 import styles from "./blog.module.css";
 
 export const metadata = {
-  title: "Legal Blog | Shams Law Chamber - Legal News & Insights",
-  description: "Read latest legal news, Supreme Court judgments, legal guides, and expert insights on Pakistani law. Stay informed with Shams Law Chamber blog.",
+  title: "Legal Blog, Pakistani Law Guides and NCCIA Insights",
+  description: "Legal guides from Shams Law Chamber on NCCIA notices, PECA cyber crime cases, criminal, family, corporate and property law in Pakistan.",
+  alternates: { canonical: "/blog" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/blog",
+    siteName: "Shams Law Chamber",
+    title: "Legal Blog, Pakistani Law Guides and NCCIA Insights | Shams Law Chamber",
+    description: "Legal guides from Shams Law Chamber on NCCIA notices, PECA cyber crime cases, criminal, family, corporate and property law in Pakistan.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Legal Blog, Pakistani Law Guides and NCCIA Insights | Shams Law Chamber",
+    description: "Legal guides from Shams Law Chamber on NCCIA notices, PECA cyber crime cases, criminal, family, corporate and property law in Pakistan.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 export default function BlogPage() {
