@@ -7,9 +7,24 @@ import { firm, contact, offices } from "@/data/firm";
 import styles from "./contact.module.css";
 
 export const metadata = {
-  title: "Contact Shams Law Chamber | Karachi Lawyers, Call or WhatsApp",
-  description:
-    "Contact Shams Law Chamber — Karachi head office at Old Sunset Boulevard, DHA Phase II, with regional offices in Hyderabad and Sukkur. Call or WhatsApp +92 310 3381280.",
+  title: "Contact Shams Law Chamber, Karachi, Hyderabad and Sukkur",
+  description: "Contact Shams Law Chamber: Karachi head office at Old Sunset Boulevard, DHA Phase II, with regional offices in Hyderabad and Sukkur. Call or WhatsApp +92 310 3381280.",
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/contact",
+    siteName: "Shams Law Chamber",
+    title: "Contact Shams Law Chamber, Karachi, Hyderabad and Sukkur | Shams Law Chamber",
+    description: "Contact Shams Law Chamber: Karachi head office at Old Sunset Boulevard, DHA Phase II, with regional offices in Hyderabad and Sukkur. Call or WhatsApp +92 310 3381280.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Shams Law Chamber, Karachi, Hyderabad and Sukkur | Shams Law Chamber",
+    description: "Contact Shams Law Chamber: Karachi head office at Old Sunset Boulevard, DHA Phase II, with regional offices in Hyderabad and Sukkur. Call or WhatsApp +92 310 3381280.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 export default function ContactPage() {
@@ -20,7 +35,7 @@ export default function ContactPage() {
 
         {/* ─── HERO BANNER ─── */}
         <section className={styles.contactHero}>
-          <Image src="/images/hero_banner.png" alt="" fill priority className={styles.heroBg} />
+          <Image src="/images/hero_banner.png" alt="Contact Shams Law Chamber Karachi head office" fill priority className={styles.heroBg} />
           <div className={styles.heroOverlay} />
           <div className={`container ${styles.heroInner}`}>
             <p className={styles.eyebrow}><span className={styles.eyebrowLine} />Get in Touch</p>
@@ -132,7 +147,7 @@ export default function ContactPage() {
               {/* Info Panel */}
               <div className={styles.infoCol}>
                 <div className={styles.infoImageWrapper}>
-                  <Image src="/images/hero_banner.png" alt="" fill className={styles.infoImg} />
+                  <Image src="/images/hero_banner.png" alt="Contact Shams Law Chamber Karachi head office" fill className={styles.infoImg} />
                   <div className={styles.infoImgOverlay} />
                 </div>
                 <div className={styles.infoCards}>
