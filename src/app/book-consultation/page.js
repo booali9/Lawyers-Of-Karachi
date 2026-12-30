@@ -4,9 +4,24 @@ import Link from "next/link";
 import styles from "./booking.module.css";
 
 export const metadata = {
-  title: "Book a Consultation",
-  description: "Schedule a free consultation with experienced lawyers in Karachi. Expert legal advice on criminal, family, property, corporate law. Available 24/7 for urgent matters.",
-  keywords: "book consultation Karachi, free legal consultation Pakistan, lawyer appointment Karachi, legal consultation online"
+  title: "Book a Legal Consultation in Karachi",
+  description: "Book a consultation with Shams Law Chamber advocates in Karachi, Hyderabad or Sukkur for criminal, family, property, corporate, banking and NCCIA cyber crime matters. Call or WhatsApp +92 310 3381280.",
+  alternates: { canonical: "/book-consultation" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/book-consultation",
+    siteName: "Shams Law Chamber",
+    title: "Book a Legal Consultation in Karachi | Shams Law Chamber",
+    description: "Book a consultation with Shams Law Chamber advocates in Karachi, Hyderabad or Sukkur for criminal, family, property, corporate, banking and NCCIA cyber crime matters. Call or WhatsApp +92 310 3381280.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Book a Legal Consultation in Karachi | Shams Law Chamber",
+    description: "Book a consultation with Shams Law Chamber advocates in Karachi, Hyderabad or Sukkur for criminal, family, property, corporate, banking and NCCIA cyber crime matters. Call or WhatsApp +92 310 3381280.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 export default function BookConsultationPage() {
