@@ -1,4 +1,4 @@
-const siteUrl = "https://shamslawchamber.com";
+const siteUrl = "https://www.shamslawchamber.com";
 
 const routes = [
   "",
