@@ -8,8 +8,9 @@ import styles from "./article.module.css";
 const NCCIA_SLUG = "received-an-nccia-notice-what-it-means-and-what-to-do-next";
 const NCCIA_TITLE = "Received an NCCIA Notice? What It Means and What to Do Next";
 
-export function generateMetadata({ params }) {
-  if (params.slug === NCCIA_SLUG) {
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  if (slug === NCCIA_SLUG) {
     return {
       title: NCCIA_TITLE,
       alternates: { canonical: `/blog/${NCCIA_SLUG}` },
