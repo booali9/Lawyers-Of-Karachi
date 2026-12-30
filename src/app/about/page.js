@@ -8,9 +8,24 @@ import { firm, practiceAreas } from "@/data/firm";
 import styles from "./about.module.css";
 
 export const metadata = {
-  title: "About Shams Law Chamber | Karachi Law Firm Since 2002",
-  description:
-    "Shams Law Chamber was founded in 2002 by Mr. Shamsuddin Rajper in Khairpur Mirs and has grown into one of Sindh's most established full-service law firms, registered with the Sindh Bar Council (No. 663/BC) with offices in Karachi, Hyderabad and Sukkur.",
+  title: "About Shams Law Chamber, Karachi Law Firm Since 2002",
+  description: "Shams Law Chamber was founded in 2002 by Shamsuddin Rajper in Khairpur Mirs and is registered with the Sindh Bar Council (No. 663/BC), with offices in Karachi, Hyderabad and Sukkur.",
+  alternates: { canonical: "/about" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/about",
+    siteName: "Shams Law Chamber",
+    title: "About Shams Law Chamber, Karachi Law Firm Since 2002 | Shams Law Chamber",
+    description: "Shams Law Chamber was founded in 2002 by Shamsuddin Rajper in Khairpur Mirs and is registered with the Sindh Bar Council (No. 663/BC), with offices in Karachi, Hyderabad and Sukkur.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Shams Law Chamber, Karachi Law Firm Since 2002 | Shams Law Chamber",
+    description: "Shams Law Chamber was founded in 2002 by Shamsuddin Rajper in Khairpur Mirs and is registered with the Sindh Bar Council (No. 663/BC), with offices in Karachi, Hyderabad and Sukkur.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 export default function AboutPage() {
@@ -23,7 +38,7 @@ export default function AboutPage() {
         <section className={styles.aboutHero}>
           <Image
             src="/images/hero_banner.png"
-            alt=""
+            alt="Shams Law Chamber advocates in Karachi, Hyderabad and Sukkur"
             fill
             priority
             className={styles.heroBgImage}
@@ -51,7 +66,7 @@ export default function AboutPage() {
                 <div className={styles.storyImageWrapper}>
                   <Image
                     src="/images/hero_banner.png"
-                    alt=""
+                    alt="Shams Law Chamber advocates in Karachi, Hyderabad and Sukkur"
                     fill
                     className={styles.storyImage}
                   />
