@@ -26,7 +26,7 @@ function initials(name) {
 function Portrait({ name, photo, className }) {
   if (photo) {
     return (
-      <Image src={photo} alt={name} fill sizes="(max-width: 768px) 100vw, 33vw" className={className} />
+      <Image src={photo} alt={`${name}, Advocate at Shams Law Chamber`} fill sizes="(max-width: 768px) 100vw, 33vw" className={className} />
     );
   }
   return (
@@ -35,6 +35,25 @@ function Portrait({ name, photo, className }) {
     </div>
   );
 }
+
+const teamSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Advocates of Shams Law Chamber",
+  itemListElement: [
+    {
+      "@type": "Person",
+      name: "Abdul Salam Sheikh",
+      jobTitle: "Senior Associate, Advocate High Court",
+      image: "https://shamslawchamber.com/images/team/abdul-salam-sheikh.jpg",
+      worksFor: { "@type": "LegalService", name: "Shams Law Chamber", url: "https://shamslawchamber.com" },
+      workLocation: { "@type": "Place", name: "Sukkur, Sindh, Pakistan" },
+      knowsAbout: ["Civil Law", "Service Matters"],
+      description:
+        "Abdul Salam Sheikh is a Senior Associate and Advocate of the High Court at Shams Law Chamber, Sukkur, with the Chamber since 19 June 2013, practising civil law and service matters.",
+    },
+  ],
+};
 
 export default function LawyersPage() {
   const stats = [
@@ -45,6 +64,10 @@ export default function LawyersPage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(teamSchema) }}
+      />
       <Navbar />
       <main className={styles.lawyersMain}>
 
