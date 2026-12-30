@@ -4,8 +4,24 @@ import Link from "next/link";
 import styles from "./faq.module.css";
 
 export const metadata = {
-  title: "Frequently Asked Questions | Shams Law Chamber",
-  description: "Find answers to common legal questions about criminal law, family law, corporate law, property disputes, and legal services in Pakistan.",
+  title: "Legal FAQs, Lawyers in Karachi Answer Common Questions",
+  description: "Answers from Shams Law Chamber advocates on legal fees, consultations, bail, FIR quashment, khula, custody, property and corporate matters in Pakistan.",
+  alternates: { canonical: "/faq" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/faq",
+    siteName: "Shams Law Chamber",
+    title: "Legal FAQs, Lawyers in Karachi Answer Common Questions | Shams Law Chamber",
+    description: "Answers from Shams Law Chamber advocates on legal fees, consultations, bail, FIR quashment, khula, custody, property and corporate matters in Pakistan.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Legal FAQs, Lawyers in Karachi Answer Common Questions | Shams Law Chamber",
+    description: "Answers from Shams Law Chamber advocates on legal fees, consultations, bail, FIR quashment, khula, custody, property and corporate matters in Pakistan.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 export default function FAQPage() {
@@ -105,6 +121,22 @@ export default function FAQPage() {
     <>
       <Navbar />
       <main className={styles.faqMain}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: faqCategories.flatMap((c) =>
+                c.faqs.map((f) => ({
+                  "@type": "Question",
+                  name: f.q,
+                  acceptedAnswer: { "@type": "Answer", text: f.a },
+                }))
+              ),
+            }),
+          }}
+        />
         {/* Hero Section */}
         <section className={styles.faqHero}>
           <div className="container text-center">
