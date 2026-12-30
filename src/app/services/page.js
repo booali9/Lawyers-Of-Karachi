@@ -4,8 +4,24 @@ import Link from "next/link";
 import styles from "./services.module.css";
 
 export const metadata = {
-  title: "Our Services | Shams Law Chamber - Expert Legal Representation",
-  description: "Comprehensive legal services in Criminal Law, Family Law, Corporate Law, Property Law, Civil Law, Constitutional Law, Cyber Crime, and Banking & Finance in Pakistan.",
+  title: "Legal Services in Karachi, Hyderabad and Sukkur",
+  description: "Legal services by Shams Law Chamber: criminal defence, family law, corporate and commercial law, property, civil litigation, constitutional petitions, banking and finance, and NCCIA cyber crime cases.",
+  alternates: { canonical: "/services" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/services",
+    siteName: "Shams Law Chamber",
+    title: "Legal Services in Karachi, Hyderabad and Sukkur | Shams Law Chamber",
+    description: "Legal services by Shams Law Chamber: criminal defence, family law, corporate and commercial law, property, civil litigation, constitutional petitions, banking and finance, and NCCIA cyber crime cases.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Legal Services in Karachi, Hyderabad and Sukkur | Shams Law Chamber",
+    description: "Legal services by Shams Law Chamber: criminal defence, family law, corporate and commercial law, property, civil litigation, constitutional petitions, banking and finance, and NCCIA cyber crime cases.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 export default function ServicesPage() {
