@@ -28,10 +28,14 @@ export async function generateMetadata({ params }) {
         };
 
   return {
-    title: `${service.title} | Shams Law Chamber`,
+    title: `${service.title} Lawyers in Karachi`,
     description: service.desc,
+    alternates: { canonical: `/services/${slug}` },
     openGraph: {
       type: "website",
+      url: `https://shamslawchamber.com/services/${slug}`,
+      siteName: "Shams Law Chamber",
+      locale: "en_PK",
       title: `${service.title} | Shams Law Chamber`,
       description: service.desc,
       images: [ogImage],
@@ -57,6 +61,33 @@ export default async function ServicePage({ params }) {
     <>
       <Navbar />
       <main className={styles.serviceMain}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "LegalService",
+                  name: `${service.title} - Shams Law Chamber`,
+                  description: service.desc,
+                  url: `https://shamslawchamber.com/services/${slug}`,
+                  provider: { "@id": "https://shamslawchamber.com/#firm" },
+                  areaServed: ["Karachi", "Hyderabad", "Sukkur", "Sindh", "Pakistan"],
+                  telephone: "+92 310 3381280",
+                },
+                {
+                  "@type": "BreadcrumbList",
+                  itemListElement: [
+                    { "@type": "ListItem", position: 1, name: "Home", item: "https://shamslawchamber.com" },
+                    { "@type": "ListItem", position: 2, name: "Legal Services", item: "https://shamslawchamber.com/services" },
+                    { "@type": "ListItem", position: 3, name: service.title, item: `https://shamslawchamber.com/services/${slug}` },
+                  ],
+                },
+              ],
+            }),
+          }}
+        />
         {service.faqs && (
           <script
             type="application/ld+json"
