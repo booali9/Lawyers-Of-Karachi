@@ -30,7 +30,12 @@ const routeImages = {
     `${siteUrl}/images/team/shamsuddin-rajper.jpg`,
     `${siteUrl}/images/nccia-investigation.jpg`,
   ],
-  "/lawyers": [`${siteUrl}/images/team/shamsuddin-rajper.jpg`],
+  "/lawyers": [
+    `${siteUrl}/images/team/shamsuddin-rajper.jpg`,
+    `${siteUrl}/images/team/fayazuddin-rajper.jpg`,
+    `${siteUrl}/images/team/jahangir-shams.jpg`,
+    `${siteUrl}/images/team/abdul-salam-sheikh.jpg`,
+  ],
   "/services/cyber-crime": [`${siteUrl}/images/nccia-investigation.jpg`],
   "/blog/received-an-nccia-notice-what-it-means-and-what-to-do-next": [
     `${siteUrl}/images/nccia-investigation.jpg`,
