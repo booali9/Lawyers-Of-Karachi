@@ -8,9 +8,24 @@ import { firm, firmStats } from "@/data/firm";
 import styles from "./lawyers.module.css";
 
 export const metadata = {
-  title: "Our Lawyers in Karachi | Shams Law Chamber",
-  description:
-    "Meet the advocates of Shams Law Chamber — managing partners, senior associates and associates practising before the District Courts, the Sindh High Court and the Superior Courts of Pakistan from Karachi, Hyderabad and Sukkur.",
+  title: "Our Lawyers in Karachi, Hyderabad and Sukkur",
+  description: "Meet the advocates of Shams Law Chamber: founder Shamsuddin Rajper, managing partners Fayazuddin Rajper and Jahangir Shams, senior associates including Abdul Salam Sheikh in Sukkur, and associates across Sindh.",
+  alternates: { canonical: "/lawyers" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/lawyers",
+    siteName: "Shams Law Chamber",
+    title: "Our Lawyers in Karachi, Hyderabad and Sukkur | Shams Law Chamber",
+    description: "Meet the advocates of Shams Law Chamber: founder Shamsuddin Rajper, managing partners Fayazuddin Rajper and Jahangir Shams, senior associates including Abdul Salam Sheikh in Sukkur, and associates across Sindh.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Our Lawyers in Karachi, Hyderabad and Sukkur | Shams Law Chamber",
+    description: "Meet the advocates of Shams Law Chamber: founder Shamsuddin Rajper, managing partners Fayazuddin Rajper and Jahangir Shams, senior associates including Abdul Salam Sheikh in Sukkur, and associates across Sindh.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 function initials(name) {
@@ -73,7 +88,7 @@ export default function LawyersPage() {
 
         {/* ─── HERO ─── */}
         <section className={styles.lawyersHero}>
-          <Image src="/images/hero_banner.png" alt="" fill priority className={styles.heroBg} />
+          <Image src="/images/hero_banner.png" alt="Advocates of Shams Law Chamber Karachi Hyderabad Sukkur" fill priority className={styles.heroBg} />
           <div className={styles.heroOverlay} />
           <div className={`container ${styles.heroInner}`}>
             <p className={`${styles.eyebrow} ${styles.eyebrowInverse}`}><span className={styles.eyebrowLine} />Our Team</p>
@@ -250,7 +265,7 @@ export default function LawyersPage() {
             <div className={styles.whyGrid}>
               <div className={styles.whyImageCol}>
                 <div className={styles.whyImageWrapper}>
-                  <Image src="/images/hero_banner.png" alt="" fill className={styles.whyImg} />
+                  <Image src="/images/hero_banner.png" alt="Advocates of Shams Law Chamber Karachi Hyderabad Sukkur" fill className={styles.whyImg} />
                 </div>
                 <div className={styles.whyFrame} />
               </div>
