@@ -3,8 +3,24 @@ import Footer from "@/components/Footer";
 import styles from "../privacy-policy/legal.module.css";
 
 export const metadata = {
-  title: "Legal Disclaimer | Shams Law Chamber",
-  description: "Important legal disclaimers regarding Shams Law Chamber website content and legal services."
+  title: "Legal Disclaimer",
+  description: "Legal disclaimer for the Shams Law Chamber website and its legal services in Karachi, Hyderabad and Sukkur, Sindh.",
+  alternates: { canonical: "/disclaimer" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/disclaimer",
+    siteName: "Shams Law Chamber",
+    title: "Legal Disclaimer | Shams Law Chamber",
+    description: "Legal disclaimer for the Shams Law Chamber website and its legal services in Karachi, Hyderabad and Sukkur, Sindh.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Legal Disclaimer | Shams Law Chamber",
+    description: "Legal disclaimer for the Shams Law Chamber website and its legal services in Karachi, Hyderabad and Sukkur, Sindh.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 export default function DisclaimerPage() {
