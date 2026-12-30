@@ -10,6 +10,29 @@ import { firm, contact, offices, firmStats, practiceAreas, clientGroups, clientL
 import { partners, founder } from "@/data/team";
 import styles from "./page.module.css";
 
+export const metadata = {
+  title: { absolute: "Shams Law Chamber | Lawyers in Karachi, Hyderabad and Sukkur" },
+  description:
+    "Shams Law Chamber is a full-service law firm established in 2002, registered with the Sindh Bar Council (No. 663/BC), with offices in Karachi, Hyderabad and Sukkur. Criminal, family, corporate, banking, property, constitutional and NCCIA cyber crime lawyers. Call or WhatsApp +92 310 3381280.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com",
+    siteName: "Shams Law Chamber",
+    title: "Shams Law Chamber | Lawyers in Karachi, Hyderabad and Sukkur",
+    description:
+      "Full-service law firm since 2002 with offices in Karachi, Hyderabad and Sukkur. Litigation, corporate advisory and NCCIA cyber crime matters across Sindh.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Shams Law Chamber | Lawyers in Karachi, Hyderabad and Sukkur",
+    description: "Full-service law firm since 2002. Karachi, Hyderabad and Sukkur offices.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
+};
+
 const whyIcons = [
   <Users size={26} key="a" />,
   <Globe size={26} key="b" />,
@@ -32,7 +55,7 @@ export default function Home() {
           <div className={styles.heroOverlay} />
           <Image
             src="/images/hero_banner.png"
-            alt=""
+            alt="Shams Law Chamber law firm in Karachi Sindh"
             fill
             priority
             className={styles.heroBgImage}
