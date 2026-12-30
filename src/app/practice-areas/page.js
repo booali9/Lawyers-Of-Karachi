@@ -9,8 +9,24 @@ import { practiceAreas } from "@/data/firm";
 import { servicesData } from "../services/[slug]/servicesData";
 
 export const metadata = {
-  title: "Practice Areas | Shams Law Chamber - Comprehensive Legal Services",
-  description: "Expert legal services across Criminal Law, Civil Law, Family Law, Corporate Law, Property Law, Cyber Crime and NCCIA matters in Pakistan.",
+  title: "Practice Areas, 16 Areas of Law in Sindh",
+  description: "Shams Law Chamber practice areas: criminal, civil, family, corporate, property, constitutional, banking and finance, tax, services law, and cyber crime and NCCIA matters in Karachi, Hyderabad and Sukkur.",
+  alternates: { canonical: "/practice-areas" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/practice-areas",
+    siteName: "Shams Law Chamber",
+    title: "Practice Areas, 16 Areas of Law in Sindh | Shams Law Chamber",
+    description: "Shams Law Chamber practice areas: criminal, civil, family, corporate, property, constitutional, banking and finance, tax, services law, and cyber crime and NCCIA matters in Karachi, Hyderabad and Sukkur.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Practice Areas, 16 Areas of Law in Sindh | Shams Law Chamber",
+    description: "Shams Law Chamber practice areas: criminal, civil, family, corporate, property, constitutional, banking and finance, tax, services law, and cyber crime and NCCIA matters in Karachi, Hyderabad and Sukkur.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 export default function PracticeAreasPage() {
