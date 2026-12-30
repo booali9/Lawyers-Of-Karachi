@@ -11,7 +11,8 @@ const NCCIA_TITLE = "Received an NCCIA Notice? What It Means and What to Do Next
 export function generateMetadata({ params }) {
   if (params.slug === NCCIA_SLUG) {
     return {
-      title: `${NCCIA_TITLE} | Shams Law Chamber`,
+      title: NCCIA_TITLE,
+      alternates: { canonical: `/blog/${NCCIA_SLUG}` },
       description:
         "Received a notice from the National Cyber Crime Investigation Agency (NCCIA)? What a PECA inquiry notice means, what you should never do, your rights, and the steps that protect you. Guidance from the NCCIA lawyers at Shams Law Chamber, Karachi.",
       openGraph: {
@@ -36,7 +37,7 @@ export function generateMetadata({ params }) {
       },
     };
   }
-  return { title: "Legal Article | Shams Law Chamber" };
+  return { title: "Legal Article", robots: { index: false, follow: true } };
 }
 
 export default async function BlogPostPage({ params }) {
