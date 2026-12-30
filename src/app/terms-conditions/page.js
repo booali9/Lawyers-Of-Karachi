@@ -3,8 +3,24 @@ import Footer from "@/components/Footer";
 import styles from "../privacy-policy/legal.module.css";
 
 export const metadata = {
-  title: "Terms & Conditions | Shams Law Chamber",
-  description: "Terms and conditions for using Shams Law Chamber legal services and website."
+  title: "Terms and Conditions",
+  description: "Terms and conditions for using the Shams Law Chamber website and legal services.",
+  alternates: { canonical: "/terms-conditions" },
+  openGraph: {
+    type: "website",
+    locale: "en_PK",
+    url: "https://shamslawchamber.com/terms-conditions",
+    siteName: "Shams Law Chamber",
+    title: "Terms and Conditions | Shams Law Chamber",
+    description: "Terms and conditions for using the Shams Law Chamber website and legal services.",
+    images: [{ url: "https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg", width: 1696, height: 1472, alt: "Shamsuddin Rajper, Founder of Shams Law Chamber" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Terms and Conditions | Shams Law Chamber",
+    description: "Terms and conditions for using the Shams Law Chamber website and legal services.",
+    images: ["https://shamslawchamber.com/images/team/shamsuddin-rajper.jpg"],
+  },
 };
 
 export default function TermsConditionsPage() {
