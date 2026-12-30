@@ -24,7 +24,7 @@ export default function robots() {
         disallow: "/private-jets",
       })),
     ],
-    sitemap: "https://shamslawchamber.com/sitemap.xml",
-    host: "https://shamslawchamber.com",
+    sitemap: "https://www.shamslawchamber.com/sitemap.xml",
+    host: "https://www.shamslawchamber.com",
   };
 }
